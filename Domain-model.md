@@ -1,2 +1,3 @@
 Domain model in class diagram designed in Visual Paradigm Online on a wiki page
 
+![domain 4-5](https://github.com/user-attachments/assets/fc60fd66-08d5-440a-932f-b17f739302d5)
