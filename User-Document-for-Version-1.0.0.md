@@ -1,5 +1,8 @@
-### Log A Maintenance Task
-From the conlsole type 'dotnet run' and press <enter>
+### Log A Maintenance Task:
+
+***
+
+From the conlsole type 'dotnet run' and press ENTER
 
 ![image](https://github.com/user-attachments/assets/f217c0a6-47ec-4312-82a9-ea0dda8ba65e)
 
@@ -13,7 +16,7 @@ Type '1' for Option 1 from the menu and press <ENTER> to log a maintenance task.
 
 Type a description and press <ENTER>
 
-Enter a future due date in the format specified. and press <ENTER>
+Enter a future due date in the format specified. and press ENTER
 
 ![image](https://github.com/user-attachments/assets/54dfd928-5347-4810-ac5d-7d8944befc49)
 
@@ -23,7 +26,9 @@ Your task will be logged SUCCESSFULLY!!!!
 
 Press <ENTER> to return to the main menu.
 
-### View an Upcoming Task
+### View an Upcoming Task:
+***
+
 To view an upcoming task, from the main menu:
 Type '3' for Option 3
 
@@ -33,7 +38,10 @@ The upcoming task will be displayed on the screen.
 Press <ENTER> to return to the main menu.
 
 ### Exit the Maintenance Tracker Applicaton:
-To exit the app, simply select option 6 to quit.
+
+***
+
+To exit the app, simply select option 6 and press ENTER to quit.
 
 ![image](https://github.com/user-attachments/assets/6916baec-58ca-4e66-b433-26cc86d39436)
 
