@@ -1,6 +1,28 @@
 ### Welcome to the Maintenance Tracker page.
 ***
+### Scenario: A Day in the Life of Mark
 
+Morning
+
+Mark steps into the kitchen and notices a small leak under the sink. “Didn’t I fix this last year?” he wonders, trying to remember the last time he called a plumber. He sighs, realizing he never kept track of past repairs.
+
+Late Morning
+
+While mowing the lawn, Mark remembers that the HVAC system is due for its annual servicing. “When did I last change the air filter?” he asks himself. He checks his phone but finds no notes about it. “I need a way to track these things,” he mutters.
+
+Lunch
+
+During lunch, Mark chats with a neighbor about home maintenance schedules. “I have a checklist for all the seasonal tasks,” they say. Mark likes the idea but wishes there was an easier way to get reminders for these tasks instead of relying on memory.
+
+Afternoon
+
+Later, Mark receives a bill for a home repair he recently had done. He wonders how much he’s spent on maintenance this year but realizes he has no organized record of costs. “If I tracked these expenses, I could budget better,” he thinks.
+
+Evening
+
+At the end of the day, Mark looks around his house, appreciating how much work goes into keeping everything in shape. “If I had a tool to log maintenance tasks, track expenses, and get reminders for recurring upkeep, I’d feel more on top of things,” he resolves.
+
+***
 
 # Deployment
 * Go to the [download project](https://github.com/arthurw007BSU/hello-CS690-FinalProject)
