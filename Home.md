@@ -1,5 +1,5 @@
 ### Welcome to the Maintenance Tracker page.
-***
+
 ### Scenario: A Day in the Life of Mark
 
 Morning
