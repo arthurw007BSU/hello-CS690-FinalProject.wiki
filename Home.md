@@ -23,6 +23,15 @@ Evening
 At the end of the day, Mark looks around his house, appreciating how much work goes into keeping everything in shape. “If I had a tool to log maintenance tasks, track expenses, and get reminders for recurring upkeep, I’d feel more on top of things,” he resolves.
 
 ***
+# Domain Model
+* Version 2
+
+![Domain Model v2 4-12](https://github.com/user-attachments/assets/45a16cd0-3a53-45a9-bd01-eda82a5392aa)
+
+* Version 1
+
+![domain 4-5](https://github.com/user-attachments/assets/24dd3d7a-718a-4b23-b825-129070174d18)
+***
 
 # Deployment
 * Go to the [download project](https://github.com/arthurw007BSU/hello-CS690-FinalProject)
