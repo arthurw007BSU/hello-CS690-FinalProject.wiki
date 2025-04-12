@@ -32,7 +32,7 @@ At the end of the day, Mark looks around his house, appreciating how much work g
 
 ![domain 4-5](https://github.com/user-attachments/assets/24dd3d7a-718a-4b23-b825-129070174d18)
 ***
-Activity diagram 
+# Activity diagram 
 
 ![Log activity](https://github.com/user-attachments/assets/e8bfc66f-1c32-4804-8ebf-a47268089d1b)
 ![expense activity](https://github.com/user-attachments/assets/067ffb3c-242f-40a6-87e8-df07cf2e1b69)
