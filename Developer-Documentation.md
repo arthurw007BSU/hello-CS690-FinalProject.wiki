@@ -5,5 +5,5 @@ How to replicate the developement environment for this project.
 * Install Git from the official GIT [GIT Resource page](https://git-scm.com/downloads)
 
 ### Clone the repository in your local
-Run the following command to clone it in your local
-git clone https://github.com/hergin/CS690-BusShuttleProject
+*Run the following command to clone it in your local
+   *`git clone https://github.com/hergin/CS690-BusShuttleProject`
