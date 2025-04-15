@@ -1,10 +1,10 @@
 Domain model
 
-Version 2
+   Version 2
 
 ![image](https://github.com/user-attachments/assets/fb1548ef-4d70-4bad-bb24-062a171a564f)
 
-Version 1
+   Version 1
 
 ![domain 4-5](https://github.com/user-attachments/assets/fc60fd66-08d5-440a-932f-b17f739302d5)
 
