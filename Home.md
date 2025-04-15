@@ -57,15 +57,6 @@ The system shall reminder user of upcoming maintenance tasks based on due dates 
 
 
 ***
-# Domain Model
-* Version 2
-
-![Domain Model v2 4-12](https://github.com/user-attachments/assets/45a16cd0-3a53-45a9-bd01-eda82a5392aa)
-
-* Version 1
-
-![domain 4-5](https://github.com/user-attachments/assets/24dd3d7a-718a-4b23-b825-129070174d18)
-***
 # Activity diagram 
 
 ![Log activity](https://github.com/user-attachments/assets/e8bfc66f-1c32-4804-8ebf-a47268089d1b)
