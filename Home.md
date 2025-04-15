@@ -50,3 +50,7 @@ At the end of the day, Mark looks around his house, appreciating how much work g
 * Type 'dotnet run'
 
 * Have fun!
+
+# Constraints
+
+Must use dotnet version 8 and produce a console project as the user interface.
