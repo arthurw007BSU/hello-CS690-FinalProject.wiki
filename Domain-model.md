@@ -1,4 +1,3 @@
-Domain model
 
 #   version 1.1
 
