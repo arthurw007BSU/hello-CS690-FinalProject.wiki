@@ -24,8 +24,8 @@ At the end of the day, Mark looks around his house, appreciating how much work g
 
 ***
 # Business Requirements
-* BR1. Track Past Maintenance Activities
-The system shall allow Mark to log maintenance tasks and review previous tasks with details such as date, description.
+* BR1. Log Maintenance Activities
+The system shall allow user to log maintenance tasks and review previous tasks with details such as date, description.
 
 * BR2. Manage Recurring Maintenance Tasks
 The system shall allow the user to view reminders of recurring maintenance 
@@ -38,6 +38,17 @@ The system shall reminder user of upcoming maintenance tasks based on due dates 
 
 * BR5. User-Friendly Interface
 The system shall be simple and intuitive to use
+***
+# use cases
+* UC1 Logging a new tasks.
+   * from the menu the user will select the log task option:
+   * the user will input a description of the task
+   * the user will input a due date for the task.
+   * the user will be allowed to input notes regarding the task.
+   * the task will be saved.
+   * the system will confirm the success of the operation.
+* UC2 L
+
 
 
 ***
