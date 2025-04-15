@@ -49,7 +49,7 @@ The system shall reminder user of upcoming maintenance tasks based on due dates 
    * the user will be allowed to input notes regarding the expense.
    * the expense will be saved.
    * the system will confirm the success of the operation.
-* UC3 Viewing Reminders
+* UC3 [View Reminders/Upcoming tasks](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/18)
    * from the menu the user will select the view upcoming tasks option:
    * the system will display a list of open tasks.
 
