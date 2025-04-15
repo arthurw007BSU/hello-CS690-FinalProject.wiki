@@ -47,7 +47,17 @@ The system shall be simple and intuitive to use
    * the user will be allowed to input notes regarding the task.
    * the task will be saved.
    * the system will confirm the success of the operation.
-* UC2 L
+* UC2 Logging an expense.
+   * from the menu the user will select the log expense option:
+   * the system will display a list of open tasks
+   * the user select the task id for the task the expense is tied to.
+   * the user will be allowed to input notes regarding the expense.
+   * the expense will be saved.
+   * the system will confirm the success of the operation.
+* UC3 Viewing Reminders
+   * from the menu the user will select the view upcoming tasks option:
+   * the system will display a list of open tasks.
+
 
 
 
