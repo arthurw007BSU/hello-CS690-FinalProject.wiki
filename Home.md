@@ -27,17 +27,12 @@ At the end of the day, Mark looks around his house, appreciating how much work g
 * BR1. Log Maintenance Activities
 The system shall allow user to log maintenance tasks and review previous tasks with details such as date, description.
 
-* BR2. Manage Recurring Maintenance Tasks
-The system shall allow the user to view reminders of recurring maintenance 
-
-* BR3. Expense Tracking 
+* BR2. Expense Tracking 
 The system shall allow user to log expenses related to maintenance tasks.
 
-* BR4. Notifications and Reminders
+* BR3. Notifications and Reminders
 The system shall reminder user of upcoming maintenance tasks based on due dates or recurring schedules.
 
-* BR5. User-Friendly Interface
-The system shall be simple and intuitive to use
 ***
 # use cases
 * UC1 Logging a new tasks.
