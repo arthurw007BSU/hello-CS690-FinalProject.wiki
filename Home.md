@@ -25,16 +25,16 @@ At the end of the day, Mark looks around his house, appreciating how much work g
 ***
 # Business Requirements
 * BR1. Track Past Maintenance Activities
-The system shall allow Mark to log maintenance tasks (e.g., fixing a leak, HVAC servicing) and review past activities with details such as date, description, and service provider.
+The system shall allow Mark to log maintenance tasks and review previous tasks with details such as date, description.
 
 * BR2. Manage Recurring Maintenance Tasks
-The system shall support the scheduling and automatic reminders of recurring maintenance (e.g., change air filter every 90 days, HVAC annual service).
+The system shall allow the user to view reminders of recurring maintenance 
 
 * BR3. Expense Tracking 
-The system shall enable Mark to log expenses related to maintenance tasks and generate reports or summaries to help track total costs and budget more effectively.
+The system shall allow user to log expenses related to maintenance tasks.
 
 * BR4. Notifications and Reminders
-The system shall eminder user of upcoming maintenance tasks based on due dates or recurring schedules.
+The system shall reminder user of upcoming maintenance tasks based on due dates or recurring schedules.
 
 * BR5. User-Friendly Interface
 The system shall be simple and intuitive to use
