@@ -34,7 +34,7 @@ The system shall allow user to log expenses related to maintenance tasks.
 The system shall reminder user of upcoming maintenance tasks based on due dates or recurring schedules.
 
 ***
-# use cases
+# Use cases
 * UC1 [Create / Log a Maintenance Task](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/11)
    * from the menu the user will select the log task option:
    * the user will input a description of the task
