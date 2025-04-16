@@ -1,3 +1,74 @@
+# Home Maintenance Tracker v2 – User Guide
+
+## 
+The Home Maintenance Tracker is a simple console-based application that helps homeowners:
+- Track one-time and recurring maintenance tasks
+- Log expenses related to maintenance
+- Set reminders for upcoming recurring tasks
+- Mark tasks as complete
+
+All data is saved automatically to local files (`tasks.json` and `expenses.json`).
+
+---
+
+## How to Run the Program
+
+1. Open a terminal or command prompt
+2. Navigate to the folder containing the published `.exe` or `.dll`
+3. Run:
+
+dotnet MaintenanceTracker.dll
+
+Or, if you have a self-contained executable:
+```bash
+./MaintenanceTracker.exe
+```
+
+---
+
+## Main Menu Options
+
+| Option | Description |
+|--------|-------------|
+| `1` Log a Maintenance Task | Create a new task with due date, and optionally mark it as recurring |
+| `2` Mark a Task as Complete | Mark a selected task as finished |
+| `3` View Upcoming Tasks | Display all tasks, sorted by due date |
+| `4` Log an Expense | Attach a cost entry to a maintenance task |
+| `5` View Reminders | Show upcoming recurring tasks due in the next 7 days |
+| `6` Quit | Exit the program safely |
+
+---
+
+## Recurring Tasks
+
+- When logging a task, you're asked if it's recurring
+- You can enter how many days should pass between occurrences
+- The app reminds you when a recurring task is due soon
+
+---
+
+## Data Storage
+
+The following files are automatically created and updated:
+
+- `tasks.json` — All saved maintenance tasks
+- `expenses.json` — All logged expenses
+
+You don’t need to save anything manually.
+
+---
+
+## Notes
+
+- The app runs entirely in the terminal
+- Date format must be entered as `yyyy-mm-dd` (e.g., `2025-06-15`)
+- Expense amounts must be numeric (e.g., `129.99`)
+- Completed recurring tasks do **not** currently generate new instances automatically (this is planned for a future update)
+
+---
+
+***
+
 # version 1.0.0
 ### Log A Maintenance Task:
 
