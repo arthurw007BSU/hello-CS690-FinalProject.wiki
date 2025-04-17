@@ -43,7 +43,7 @@ All data is saved automatically to local files (`tasks.json` and `expenses.json`
 
 ---
 
-## Log a Task Option 1
+## Option 1: Log a Maintenance Task 
 Select option 1 from the main menu
 
 ![image](https://github.com/user-attachments/assets/2e841f60-480c-4cd1-b7cf-4dd7c8b944d0)
@@ -66,7 +66,7 @@ Press 'Enter' to log the task
 
 Press 'Enter' once more to return the main menu
 
-## Mark a Task Complete Option 2
+## Option 2: Mark a Task as Complete
 Select option 2 from the main menu
 
 ![image](https://github.com/user-attachments/assets/108d38b8-32d9-47a6-bae4-42d3c2067427)
@@ -79,7 +79,7 @@ Press 'Enter' and you will see that the operation was completed successfully.
 
 ![image](https://github.com/user-attachments/assets/79fece5c-9901-45fa-8ede-3b45a3bc5cb1)
 
-## View Upcoming Tasks  Option 3
+## Option 3: View Upcoming Tasks
 
 From the Main Menu select option 3
 
@@ -91,7 +91,7 @@ The upcoming tasks will be displayed.
 
 Press 'Enter' to continue back to 'Main Menu'
 
-## Log an Expense Option 4
+## Option 4: Log an Expense 
 
 From the Main Menu select option 4
 
@@ -110,30 +110,32 @@ Enter a note for the expense.
 ![image](https://github.com/user-attachments/assets/8ee0e861-c15b-46a0-b418-7ea55b665154)
 
 Press 'Enter' to complete this operation
+
 ![image](https://github.com/user-attachments/assets/226d015f-4345-498d-b63e-c2e2425a7331)
 
+Press "Enter to return to the Main Menu
 
+## Option 5: View Reminders
 
+From the Main Menu Screen Select Option 5
 
+![image](https://github.com/user-attachments/assets/b5b84765-318d-4dd5-ab10-603ca2eaf21f)
 
+Any upcoming recurring tasks due within 7 days will be displayed on the screen.
 
+![image](https://github.com/user-attachments/assets/4108829d-51d4-423b-a1fb-e724127e7868)
 
+Press 'Enter to return to the Main Menu
 
+## Option 6: Quit the Application
 
+From the Main Menu Screen Select Option 6
 
+![image](https://github.com/user-attachments/assets/7b5081c4-c4e2-44e5-8c66-d31d06bd0c18)
 
+The application close.
 
-
- 
-
-
-## Recurring Tasks
-
-- When logging a task, you're asked if it's recurring
-- You can enter how many days should pass between occurrences
-- The app reminds you when a recurring task is due soon
-
----
+![image](https://github.com/user-attachments/assets/34c31813-d0a8-49b2-adb8-7006b9aa6bdb)
 
 ## Data Storage
 
