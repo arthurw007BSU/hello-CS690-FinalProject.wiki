@@ -14,15 +14,19 @@ All data is saved automatically to local files (`tasks.json` and `expenses.json`
 ## How to Run the Program
 
 1. Open a terminal or command prompt
-2. Navigate to the folder containing the published `.exe` or `.dll`
+2. Navigate to the root folder folder you extracted the files to. eg(MaintenanceTracker/)  Hint: the folder should contain `MaintenanceTracker.exe` or `MaintenanceTracker.dll` files in it.
 3. Run:
 
-dotnet MaintenanceTracker.dll
+   dotnet `MaintenanceTracker.dll`
 
-Or, if you have a self-contained executable:
-```bash
-./MaintenanceTracker.exe
-```
+   --or-- 
+
+   simply type `MaintenanceTracker.exe`
+
+   --or--
+
+   from windows file explorer: 
+   double click `MaintanenceTracker.exe`
 
 ---
 
@@ -38,6 +42,31 @@ Or, if you have a self-contained executable:
 | `6` Quit | Exit the program safely |
 
 ---
+
+## Log a Task Option 1
+select option 1
+
+![image](https://github.com/user-attachments/assets/2e841f60-480c-4cd1-b7cf-4dd7c8b944d0)
+
+enter a desicription of the task
+
+![image](https://github.com/user-attachments/assets/e87f56bf-2784-4587-b8c7-1d38cea2fe3d)
+
+Enter a due date for the task in yyyy-mm-dd format
+
+![image](https://github.com/user-attachments/assets/f45236cf-5ba6-4323-b342-bd0a7320b9d1)
+
+Enter 'y' or 'n' to set a recurrence
+
+![image](https://github.com/user-attachments/assets/2b7d3f0f-9264-4963-be96-10b7107e0ec8)
+
+Press 'Enter' to log the task
+
+![image](https://github.com/user-attachments/assets/7438481b-79bc-4180-aa26-df0c0ab2ab93)
+
+Press 'Enter' once more to return the main menu
+
+
 
 ## Recurring Tasks
 
