@@ -44,11 +44,11 @@ All data is saved automatically to local files (`tasks.json` and `expenses.json`
 ---
 
 ## Log a Task Option 1
-select option 1
+Select option 1 from the main menu
 
 ![image](https://github.com/user-attachments/assets/2e841f60-480c-4cd1-b7cf-4dd7c8b944d0)
 
-enter a desicription of the task
+Enter a desicription of the task
 
 ![image](https://github.com/user-attachments/assets/e87f56bf-2784-4587-b8c7-1d38cea2fe3d)
 
@@ -66,6 +66,21 @@ Press 'Enter' to log the task
 
 Press 'Enter' once more to return the main menu
 
+## Mark a Task Complete Option 2
+Select option 2 from the main menu
+
+![image](https://github.com/user-attachments/assets/108d38b8-32d9-47a6-bae4-42d3c2067427)
+
+Select the task by 'ID' that you want to mark as complete.
+
+![image](https://github.com/user-attachments/assets/67d630da-b012-4754-92ed-1fbcbb15fc33)
+
+Press 'Enter' and you will see that the operation was completed successfully.
+
+![image](https://github.com/user-attachments/assets/79fece5c-9901-45fa-8ede-3b45a3bc5cb1)
+
+
+ 
 
 
 ## Recurring Tasks
