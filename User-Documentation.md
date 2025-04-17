@@ -79,6 +79,50 @@ Press 'Enter' and you will see that the operation was completed successfully.
 
 ![image](https://github.com/user-attachments/assets/79fece5c-9901-45fa-8ede-3b45a3bc5cb1)
 
+## View Upcoming Tasks  Option 3
+
+From the Main Menu select option 3
+
+![image](https://github.com/user-attachments/assets/0c0994a7-a8f3-4528-a1f7-1efb85f84a38)
+
+The upcoming tasks will be displayed.
+
+![image](https://github.com/user-attachments/assets/8f444fc5-5d49-4b83-aab7-febf224de089)
+
+Press 'Enter' to continue back to 'Main Menu'
+
+## Log an Expense Option 4
+
+From the Main Menu select option 4
+
+![image](https://github.com/user-attachments/assets/93d665f1-97bb-4cd0-9d9a-18da13bafd5b)
+
+Enter the ID nubmer for this expense
+
+![image](https://github.com/user-attachments/assets/803c43b1-5beb-414d-a0f7-589ed3550c70)
+
+Enter an amount to for the expense
+
+![image](https://github.com/user-attachments/assets/8e5fe337-04b0-4807-bfe1-01ab6446acf7)
+
+Enter a note for the expense.
+
+![image](https://github.com/user-attachments/assets/8ee0e861-c15b-46a0-b418-7ea55b665154)
+
+Press 'Enter' to complete this operation
+![image](https://github.com/user-attachments/assets/226d015f-4345-498d-b63e-c2e2425a7331)
+
+
+
+
+
+
+
+
+
+
+
+
 
  
 
