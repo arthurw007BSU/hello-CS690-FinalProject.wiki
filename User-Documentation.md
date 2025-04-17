@@ -25,7 +25,8 @@ All data is saved automatically to local files (`tasks.json` and `expenses.json`
 
    --or--
 
-   from windows file explorer: 
+   from windows file explorer:
+ 
    double click `MaintanenceTracker.exe`
 
 ---
