@@ -44,18 +44,28 @@ The system shall reminder user of upcoming maintenance tasks based on due dates 
    * the task will be saved.
    * the system will confirm the success of the operation.
 
-   [FR1 Create / Log a Maintenance Task](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/11)
+   * [FR1 Create / Log a Maintenance Task](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/11)
 
-   [NFR1](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/12)
+   * [NFR1 Save tasks in a file](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/12)
+
+   * [NFR1.2 Create task with recurrence](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/14)
 
 
-* UC2 [Log an Expense](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/16)
+* UC2 
    * from the menu the user will select the log expense option:
    * the system will display a list of open tasks
    * the user select the task id for the task the expense is tied to.
    * the user will be allowed to input notes regarding the expense.
    * the expense will be saved.
    * the system will confirm the success of the operation.
+
+   * [FR2 Log an Expense](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/16)
+
+   * [NFR2 Save expense to file ](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/21)
+
+
+
+
 * UC3 [View Reminders/Upcoming tasks](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/18)
    * from the menu the user will select the view upcoming tasks option:
    * the system will display a list of open tasks.
