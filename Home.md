@@ -46,7 +46,7 @@ The system shall reminder user of upcoming maintenance tasks based on due dates 
 
    * [FR1 Create / Log a Maintenance Task](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/11)
 
-   * [NFR1 Save tasks in a file](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/12)
+   * [NFR1.1 Save tasks in a file](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/12)
 
    * [NFR1.2 Create task with recurrence](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/14)
 
