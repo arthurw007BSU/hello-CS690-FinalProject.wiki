@@ -50,6 +50,7 @@ The system shall reminder user of upcoming maintenance tasks based on due dates 
 
    * [NFR1.2 Create task with recurrence](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/14)
 
+   * [NFR4: Easy menu](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/20)
 
 * UC2 
    * from the menu the user will select the log expense option:
