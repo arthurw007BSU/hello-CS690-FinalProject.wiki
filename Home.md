@@ -43,6 +43,8 @@ The system shall reminder user of upcoming maintenance tasks based on due dates 
    * the user will be allowed to input notes regarding the task.
    * the task will be saved.
    * the system will confirm the success of the operation.
+[FR1 Create / Log a Maintenance Task](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/11)
+
 * UC2 [Log an Expense](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/16)
    * from the menu the user will select the log expense option:
    * the system will display a list of open tasks
