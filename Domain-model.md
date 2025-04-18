@@ -1,3 +1,7 @@
+#   version 2.0
+
+![DomainModel V2](https://github.com/user-attachments/assets/1e0f720e-e3e0-41ee-9035-78e8d5ae02d0)
+
 
 #   version 1.1
 
