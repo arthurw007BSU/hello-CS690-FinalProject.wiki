@@ -63,10 +63,11 @@ The system shall reminder user of upcoming maintenance tasks based on due dates 
 
    * [NFR2 Save expense to file ](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/21)
 
-
-* UC3 [View Reminders/Upcoming tasks](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/18)
+* UC3
    * from the menu the user will select the view upcoming tasks option:
    * the system will display a list of open tasks.
+
+   * [FR3 View Reminders/Upcoming tasks](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/18)
 
 ***
 # Constraints
