@@ -36,7 +36,7 @@ The system shall reminder user of upcoming maintenance tasks based on due dates 
 ***
 
 # Use cases
-* UC1 
+* UC1: User logs a task
    * from the menu the user will select the log task option:
    * the user will input a description of the task
    * the user will input a due date for the task.
@@ -50,9 +50,9 @@ The system shall reminder user of upcoming maintenance tasks based on due dates 
 
    * [NFR1.2 Create task with recurrence](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/14)
 
-   * [NFR4: Easy menu](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/20)
+   * [NFR1.1: Easy menu](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/20)
 
-* UC2 
+* UC2: User logs an expense
    * from the menu the user will select the log expense option:
    * the system will display a list of open tasks
    * the user select the task id for the task the expense is tied to.
@@ -62,13 +62,15 @@ The system shall reminder user of upcoming maintenance tasks based on due dates 
 
    * [FR2 Log an Expense](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/16)
 
-   * [NFR2 Save expense to file ](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/21)
+   * [NFR2.1 Save expense to file ](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/21)
 
-* UC3
+* UC3:  View reminders of upcoming tasks
    * from the menu the user will select the view upcoming tasks option:
    * the system will display a list of open tasks.
 
    * [FR3 View Reminders/Upcoming tasks](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/18)
+
+   * [NFR3.1: Allow the user input time frame for reminder ](https://github.com/arthurw007BSU/hello-CS690-FinalProject/issues/19)
 
 ***
 # Constraints
