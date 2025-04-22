@@ -141,6 +141,10 @@ The following files are automatically created and updated:
 You don’t need to save anything manually.
 
 ## Notes
+Some environments do not display the emojis on the menu correctly. 
+this is an encoding issue with the terminal you are using and 
+![image](https://github.com/user-attachments/assets/22e12b26-d746-44e2-a905-2a01dc1bbeec)
+
 
 - The app runs entirely in the terminal
 - Date format must be entered as `yyyy-mm-dd` (e.g., `2025-06-15`)
