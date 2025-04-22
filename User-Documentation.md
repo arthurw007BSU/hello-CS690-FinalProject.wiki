@@ -7,8 +7,6 @@ The Home Maintenance Tracker is a simple console-based application that helps ho
 - Set reminders for upcoming recurring tasks
 - Mark tasks as complete
 
-All data is saved automatically to local files (`tasks.json` and `expenses.json`).
-
 ---
 
 ## How to Run the Program
@@ -30,7 +28,7 @@ All data is saved automatically to local files (`tasks.json` and `expenses.json`
 
 ![image](https://github.com/user-attachments/assets/dd27339b-0e64-4f4e-ae29-ac59dea9b4f7)
 
-use the UP/Down arrow keys to select your options
+Use the UP or DOWN arrow keys to select the menu options
 
 ---
 
@@ -39,7 +37,7 @@ use the UP/Down arrow keys to select your options
 
 ![image](https://github.com/user-attachments/assets/8e3fb033-5d71-4cfd-8fa5-d9dd174ce523)
 
-* Enter a desicription of the task
+* Type in a desicription of the task and press [ENTER]
 
 ![image](https://github.com/user-attachments/assets/e87f56bf-2784-4587-b8c7-1d38cea2fe3d)
 
@@ -51,84 +49,84 @@ use the UP/Down arrow keys to select your options
 
 ![image](https://github.com/user-attachments/assets/2b7d3f0f-9264-4963-be96-10b7107e0ec8)
 
-* Press 'Enter' to log the task
+* Press [ENTER] to log the task
 
 ![image](https://github.com/user-attachments/assets/7438481b-79bc-4180-aa26-df0c0ab2ab93)
 
-* Press 'Enter' once more to return the main menu
+* Press [ENTER] once more to return the main menu
 
 ## Option 2: Mark a Task as Complete
-Select option 2 from the main menu
+* Select option 2 from the main menu
 
 ![image](https://github.com/user-attachments/assets/f6648a0a-607e-480c-b1c3-18b4760cac99)
 
-You will be presented with a list of task for you to choose as complete
+* You will be presented with a list of task for you to choose as complete
 
 ![image](https://github.com/user-attachments/assets/108d38b8-32d9-47a6-bae4-42d3c2067427)
 
-Select the task by 'ID' that you want to mark as complete.
+* Select the task by 'ID' that you want to mark as complete.
 
 ![image](https://github.com/user-attachments/assets/67d630da-b012-4754-92ed-1fbcbb15fc33)
 
-Press 'Enter' and you will see that the operation was completed successfully.
+* Press [ENTER]  and you will see that the operation was completed successfully.
 
 ![image](https://github.com/user-attachments/assets/79fece5c-9901-45fa-8ede-3b45a3bc5cb1)
 
 ## Option 3: View Upcoming Tasks
 
-From the Main Menu select option 3
+* From the Main Menu select option 3
 
 ![image](https://github.com/user-attachments/assets/db16fa57-71a6-4283-afbb-0b135abf9f70)
 
-The upcoming tasks will be displayed.
+* The upcoming tasks will be displayed.
 
 ![image](https://github.com/user-attachments/assets/8f444fc5-5d49-4b83-aab7-febf224de089)
 
-Press 'Enter' to continue back to 'Main Menu'
+* Press [ENTER] to continue back to 'Main Menu'
 
 ## Option 4: Log an Expense 
 
-From the Main Menu select option 4
+* From the Main Menu select option 4
 
 ![image](https://github.com/user-attachments/assets/00573e18-763a-466e-8517-e9b6a4008ab5)
 
-Enter the ID nubmer for this expense
+* Select the ID nubmer for this expense you want to log
 
 ![image](https://github.com/user-attachments/assets/803c43b1-5beb-414d-a0f7-589ed3550c70)
 
-Enter an amount to for the expense
+* Enter an amount to for the expense
 
 ![image](https://github.com/user-attachments/assets/8e5fe337-04b0-4807-bfe1-01ab6446acf7)
 
-Enter a note for the expense.
+* Enter a note for the expense.
 
 ![image](https://github.com/user-attachments/assets/8ee0e861-c15b-46a0-b418-7ea55b665154)
 
-Press 'Enter' to complete this operation
+* Press [ENTER] to complete this operation
 
 ![image](https://github.com/user-attachments/assets/226d015f-4345-498d-b63e-c2e2425a7331)
 
-Press "Enter to return to the Main Menu
+Press [ENTER] to return to the Main Menu
 
 ## Option 5: View Reminders
 
-From the Main Menu Screen Select Option 5
+* From the Main Menu Screen Select Option 5
 
 ![image](https://github.com/user-attachments/assets/4b89138e-a76a-4a3c-a5f0-3699a6da0914)
 
-Any upcoming recurring tasks due within the next 7 days will be displayed on the screen.
+* Any upcoming recurring tasks due within the next 7 days will be displayed on the screen.
 
 ![image](https://github.com/user-attachments/assets/4108829d-51d4-423b-a1fb-e724127e7868)
 
-Press 'Enter to return to the Main Menu
+Press [ENTER] to return to the Main Menu
 
 ## Option 6: Quit the Application
 
-From the Main Menu Screen Select Option 6
+* From the Main Menu Screen Select Option 6
 
 ![image](https://github.com/user-attachments/assets/d65cd4bc-59bb-4048-b41c-f13c3bd258c4)
 
-The application will close.
+* The application will close.
 
 ![image](https://github.com/user-attachments/assets/34c31813-d0a8-49b2-adb8-7006b9aa6bdb)
 
