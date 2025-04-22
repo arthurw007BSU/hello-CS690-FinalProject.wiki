@@ -156,6 +156,4 @@ The following files are automatically created and updated:
 
 You don’t need to save anything manually.
 
----
-
 ***
