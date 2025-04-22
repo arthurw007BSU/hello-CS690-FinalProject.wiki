@@ -1,29 +1,29 @@
 
-Main Menu
+# Main Menu
 
 ![001Main-Menu](https://github.com/user-attachments/assets/f4a8cf73-d5c3-45d3-8654-3e14d64ead2e)
 
-Log a Task
+# Log a Task
 
 ![1LogTask](https://github.com/user-attachments/assets/fc8087a2-0b25-4f5d-a3b5-41255b22d69e)
 
-Mark Task Complete
+# Mark Task Complete
 
 ![2Mark task Complete](https://github.com/user-attachments/assets/31c1fc77-7da4-42f6-8d2d-89a11e878124)
 
-View Upcoming Task
+# View Upcoming Task
 
 ![3upcoming tasks](https://github.com/user-attachments/assets/e01e9b09-a445-45be-b936-7d240e7a6e13)
 
-Log an Expense
+# Log an Expense
 
 ![4Log an expense](https://github.com/user-attachments/assets/d3c8bf3c-c795-4f3f-92ac-af13f2b0d427)
 
-View Reminders
+# View Reminders
 
 ![5Reminders](https://github.com/user-attachments/assets/94fd145b-835a-4917-bd29-af90b1aa6652)
 
-Quit the Application
+# Quit the Application
 
 ![6_quit](https://github.com/user-attachments/assets/380c3643-3e65-43cd-9340-da053af98611)
 
