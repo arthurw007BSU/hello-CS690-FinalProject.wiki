@@ -128,7 +128,7 @@ Press [ENTER] to return to the Main Menu
 
 * The application will close.
 
-![image](https://github.com/user-attachments/assets/34c31813-d0a8-49b2-adb8-7006b9aa6bdb)
+![image](https://github.com/user-attachments/assets/ff1d1b59-a2f7-412f-b944-29d8f7064123)
 
 ## Data Storage
 
@@ -147,6 +147,15 @@ You don’t need to save anything manually.
 - Date format must be entered as `yyyy-mm-dd` (e.g., `2025-06-15`)
 - Expense amounts must be numeric (e.g., `129.99`)
 - Completed recurring tasks do **not** currently generate new instances automatically (this is planned for a future update)
+
+## Data Storage
+
+The following files are automatically created and updated:
+
+- `tasks.json` — All saved maintenance tasks
+- `expenses.json` — All logged expenses
+
+You don’t need to save anything manually.
 
 ---
 
