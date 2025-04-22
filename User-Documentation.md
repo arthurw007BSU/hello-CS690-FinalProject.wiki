@@ -19,36 +19,25 @@ All data is saved automatically to local files (`tasks.json` and `expenses.json`
 
    dotnet `MaintenanceTracker.dll`
 
-   --or-- 
-
-   simply type `MaintenanceTracker.exe`
-
-   --or--
-
-   from windows file explorer:
- 
-   double click `MaintanenceTracker.exe`
+![Screenshot 2025-04-22 141516](https://github.com/user-attachments/assets/f1dbd579-9cf2-497b-910c-cf4520349528)
 
 ---
-## reminders for upcoming tasks are presented when you start the appliction
+## Reminders for upcoming tasks are presented when you start the appliction
+
+![image](https://github.com/user-attachments/assets/c7bbe583-4170-44c4-aa6a-2bdb981fc606)
 
 ## Main Menu Options
 
-| Option | Description |
-|--------|-------------|
-| `1` Log a Maintenance Task | Create a new task with due date, and optionally mark it as recurring |
-| `2` Mark a Task as Complete | Mark a selected task as finished |
-| `3` View Upcoming Tasks | Display all tasks, sorted by due date |
-| `4` Log an Expense | Attach a cost entry to a maintenance task |
-| `5` View Reminders | Show upcoming recurring tasks due in the next 7 days |
-| `6` Quit | Exit the program safely |
+![image](https://github.com/user-attachments/assets/dd27339b-0e64-4f4e-ae29-ac59dea9b4f7)
+
+use the UP/Down arrow keys to select your options
 
 ---
 
 ## Option 1: Log a Maintenance Task 
 Select option 1 from the main menu
 
-![image](https://github.com/user-attachments/assets/2e841f60-480c-4cd1-b7cf-4dd7c8b944d0)
+![image](https://github.com/user-attachments/assets/8e3fb033-5d71-4cfd-8fa5-d9dd174ce523)
 
 Enter a desicription of the task
 
@@ -71,6 +60,10 @@ Press 'Enter' once more to return the main menu
 ## Option 2: Mark a Task as Complete
 Select option 2 from the main menu
 
+![image](https://github.com/user-attachments/assets/f6648a0a-607e-480c-b1c3-18b4760cac99)
+
+You will be presented with a list of task for you to choose as complete
+
 ![image](https://github.com/user-attachments/assets/108d38b8-32d9-47a6-bae4-42d3c2067427)
 
 Select the task by 'ID' that you want to mark as complete.
@@ -85,7 +78,7 @@ Press 'Enter' and you will see that the operation was completed successfully.
 
 From the Main Menu select option 3
 
-![image](https://github.com/user-attachments/assets/0c0994a7-a8f3-4528-a1f7-1efb85f84a38)
+![image](https://github.com/user-attachments/assets/db16fa57-71a6-4283-afbb-0b135abf9f70)
 
 The upcoming tasks will be displayed.
 
@@ -97,7 +90,7 @@ Press 'Enter' to continue back to 'Main Menu'
 
 From the Main Menu select option 4
 
-![image](https://github.com/user-attachments/assets/93d665f1-97bb-4cd0-9d9a-18da13bafd5b)
+![image](https://github.com/user-attachments/assets/00573e18-763a-466e-8517-e9b6a4008ab5)
 
 Enter the ID nubmer for this expense
 
