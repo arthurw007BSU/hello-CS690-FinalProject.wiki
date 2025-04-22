@@ -1,4 +1,4 @@
-# Home Maintenance Tracker v2 – User Guide
+# Home Maintenance Tracker v3 – User Guide
 
 ## 
 The Home Maintenance Tracker is a simple console-based application that helps homeowners:
@@ -30,6 +30,7 @@ All data is saved automatically to local files (`tasks.json` and `expenses.json`
    double click `MaintanenceTracker.exe`
 
 ---
+## reminders for upcoming tasks are presented when you start the appliction
 
 ## Main Menu Options
 
