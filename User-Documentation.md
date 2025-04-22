@@ -130,6 +130,7 @@ Press [ENTER] to return to the Main Menu
 
 ![image](https://github.com/user-attachments/assets/ff1d1b59-a2f7-412f-b944-29d8f7064123)
 
+---
 ## Data Storage
 
 The following files are automatically created and updated:
@@ -138,8 +139,6 @@ The following files are automatically created and updated:
 - `expenses.json` — All logged expenses
 
 You don’t need to save anything manually.
-
----
 
 ## Notes
 
