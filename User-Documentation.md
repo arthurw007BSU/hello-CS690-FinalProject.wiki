@@ -142,14 +142,19 @@ You don’t need to save anything manually.
 
 ## Notes
 Some environments do not display the emojis on the menu correctly. 
-this is an encoding issue with the terminal you are using and 
+
+Instead of icons you see question marks next to the selection.
+
 ![image](https://github.com/user-attachments/assets/22e12b26-d746-44e2-a905-2a01dc1bbeec)
 
+This is an encoding issue that may be addressed in a future release.
 
+***
 - The app runs entirely in the terminal
 - Date format must be entered as `yyyy-mm-dd` (e.g., `2025-06-15`)
 - Expense amounts must be numeric (e.g., `129.99`)
 - Completed recurring tasks do **not** currently generate new instances automatically (this is planned for a future update)
+
 
 ## Data Storage
 
