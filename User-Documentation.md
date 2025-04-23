@@ -1,4 +1,4 @@
-# Home Maintenance Tracker v3 – User Guide
+# Home Maintenance Tracker – User Guide
 
 ## 
 The Home Maintenance Tracker is a simple console-based application that helps homeowners:
