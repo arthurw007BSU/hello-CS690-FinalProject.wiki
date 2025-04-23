@@ -26,16 +26,16 @@ The Home Maintenance Tracker is a simple console-based application that helps ho
 
 ## Main Menu Options
 
-![image](https://github.com/user-attachments/assets/dd27339b-0e64-4f4e-ae29-ac59dea9b4f7)
+![image](https://github.com/user-attachments/assets/9b136974-3b57-42b8-9db4-8f97f06b8f89)
 
 Use the UP or DOWN arrow keys to select the menu options
 
 ---
 
-## Option 1: Log a Maintenance Task 
-* Select option 1 from the main menu
+## Logging a Maintenance Task 
+* Select 'Log a Maintenance Task' from the menu
 
-![image](https://github.com/user-attachments/assets/8e3fb033-5d71-4cfd-8fa5-d9dd174ce523)
+![image](https://github.com/user-attachments/assets/3742894e-acd1-40bc-ba5d-556c05ead820)
 
 * Type in a desicription of the task and press [ENTER]
 
@@ -55,10 +55,10 @@ Use the UP or DOWN arrow keys to select the menu options
 
 * Press [ENTER] once more to return the main menu
 
-## Option 2: Mark a Task as Complete
-* Select option 2 from the main menu
+## Marking a Task as Complete
+* Select  'Mark a Task as Complete' from the Main Menu
 
-![image](https://github.com/user-attachments/assets/f6648a0a-607e-480c-b1c3-18b4760cac99)
+![image](https://github.com/user-attachments/assets/6ac4fb96-bdba-47ca-a008-329ed66ba41a)
 
 * You will be presented with a list of task for you to choose as complete
 
@@ -72,11 +72,11 @@ Use the UP or DOWN arrow keys to select the menu options
 
 ![image](https://github.com/user-attachments/assets/79fece5c-9901-45fa-8ede-3b45a3bc5cb1)
 
-## Option 3: View Upcoming Tasks
+## Viewing Upcoming Tasks
 
-* From the Main Menu select option 3
+* Select 'View Upcoming Tasks' from the Main Menu
 
-![image](https://github.com/user-attachments/assets/db16fa57-71a6-4283-afbb-0b135abf9f70)
+![image](https://github.com/user-attachments/assets/9d03bcd9-fd71-4a03-8777-e158e10176db)
 
 * The upcoming tasks will be displayed.
 
@@ -84,11 +84,11 @@ Use the UP or DOWN arrow keys to select the menu options
 
 * Press [ENTER] to continue back to 'Main Menu'
 
-## Option 4: Log an Expense 
+## Logging an Expense 
 
-* From the Main Menu select option 4
+* Select 'Log an Expense' from the Main Menu
 
-![image](https://github.com/user-attachments/assets/00573e18-763a-466e-8517-e9b6a4008ab5)
+![image](https://github.com/user-attachments/assets/9527a637-fcee-4acb-8523-2664604ee5f8)
 
 * Select the ID nubmer for this expense you want to log
 
@@ -108,11 +108,11 @@ Use the UP or DOWN arrow keys to select the menu options
 
 Press [ENTER] to return to the Main Menu
 
-## Option 5: View Reminders
+## Viewing Reminders
 
-* From the Main Menu Screen Select Option 5
+* Select 'View Reminders' from the Main Menu
 
-![image](https://github.com/user-attachments/assets/4b89138e-a76a-4a3c-a5f0-3699a6da0914)
+![image](https://github.com/user-attachments/assets/3d78ba09-c2ac-4e97-97f5-7bc95ac41d65)
 
 * Any upcoming recurring tasks due within the next 7 days will be displayed on the screen.
 
@@ -120,11 +120,11 @@ Press [ENTER] to return to the Main Menu
 
 Press [ENTER] to return to the Main Menu
 
-## Option 6: Quit the Application
+## Quit the Application
 
-* From the Main Menu Screen Select Option 6
+* Select 'Quit' from the Main Menu
 
-![image](https://github.com/user-attachments/assets/d65cd4bc-59bb-4048-b41c-f13c3bd258c4)
+![image](https://github.com/user-attachments/assets/191f93f4-0e92-4891-986e-db69eb00934e)
 
 * The application will close.
 
