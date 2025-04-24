@@ -28,7 +28,7 @@ This document is for a semi technical person to run and maintain the application
 OR
 * Open a terminal or command prompt.
 
-`*`Navigate to the folder MaintenanceTracker folder where you unzipped the files.
+   * Navigate to the folder MaintenanceTracker folder where you unzipped the files.
 
    * Type dotnet 'MaintenanceTracker.dll'
 
